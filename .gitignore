@@ -1,0 +1,13 @@
+zuliprc
+/imgs
+__pycache__
+*.html
+.venv
+/html
+.ruff_cache
+.nicegui
+*.env
+.idea
+.zed
+.nicegui
+.pytest_cache
